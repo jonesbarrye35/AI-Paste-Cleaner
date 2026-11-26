@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "AI Paste Cleaner – Remove ChatGPT Formatting Free Online",
+      "hasCanvas": false,
+      "bodyTextLen": 2762,
+      "bodyTextHash": "d5fb01a9b6262576082cf8edff8ec02f155d7ff75b3e2273ad470a6d2d686034",
+      "bodyTextPrefix": "Skip to the cleaner AI Paste Cleaner Home How It Works Features ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "AI Paste Cleaner – Remove ChatGPT Formatting Free Online",
+      "hasCanvas": false,
+      "bodyTextLen": 2722,
+      "bodyTextHash": "289c1b72da01e4d9c966e762880cc5a754277000582e319f51cb920b4ab21522",
+      "bodyTextPrefix": "Skip to the cleaner AI Paste Cleaner Open menu Stop Cleaning Up ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

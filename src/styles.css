@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-bg: #071426;
+  --color-bg-elev: #0d1b30;
+  --color-card: #11243d;
+  --color-primary: #1677ff;
+  --color-primary-strong: #0e63e0;
+  --color-cyan: #20d9f2;
+  --color-fg: #f5f8ff;
+  --color-muted: #a8b7ca;
+  --color-success: #22c55e;
+  --color-border: #203b59;
+  --radius-card: 1.75rem;
+  --radius-control: 0.75rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-bg);
+    color: var(--color-fg);
+    text-rendering: optimizeLegibility;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cyan);
+    outline-offset: 2px;
+  }
+
+  section[id],
+  [id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.hero-wash {
+  background: linear-gradient(180deg, var(--color-bg-elev) 0%, var(--color-bg) 70%);
+}
+
+.panel-shadow {
+  box-shadow: 0 18px 48px rgb(0 0 0 / 0.28);
+}
+
+.press {
+  transition:
+    transform 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 150ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.press:active {
+  transform: scale(0.98);
+}
+
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.chevron {
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+details[open] .chevron {
+  transform: rotate(180deg);
+}
