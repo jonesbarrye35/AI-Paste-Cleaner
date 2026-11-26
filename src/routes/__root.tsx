@@ -24,6 +24,10 @@ export const Route = createRootRoute({
   component: () => (
     <html lang="en" className="antialiased" suppressHydrationWarning>
       <head>
+        <meta
+          name="impact-site-verification"
+          value="080a219a-acf1-4d85-b29c-f09e8fb9116f"
+        />
         <HeadContent />
       </head>
       <body className="bg-bg text-fg">
