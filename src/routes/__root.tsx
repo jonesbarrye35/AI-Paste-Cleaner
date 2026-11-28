@@ -28,6 +28,11 @@ export const Route = createRootRoute({
           name="impact-site-verification"
           value="080a219a-acf1-4d85-b29c-f09e8fb9116f"
         />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2824072063531929"
+          crossOrigin="anonymous"
+        />
         <HeadContent />
       </head>
       <body className="bg-bg text-fg">

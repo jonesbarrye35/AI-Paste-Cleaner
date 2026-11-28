@@ -22,7 +22,7 @@ function PrivacyPage() {
     <PageShell>
       <article className="mx-auto w-full max-w-3xl px-4 py-12">
         <h1 className="text-3xl font-semibold tracking-tight text-balance">Privacy Policy</h1>
-        <p className="mt-4 text-sm text-muted">Last updated November 25, 2026.</p>
+        <p className="mt-4 text-sm text-muted">Last updated November 28, 2026.</p>
         <div className="mt-8 space-y-4 text-base leading-relaxed text-pretty text-muted">
           <p>
             AI Paste Cleaner is a free browser tool. This page explains what the cleaner itself does with text you
@@ -54,9 +54,12 @@ function PrivacyPage() {
           <p>
             This policy does not claim that the entire website collects absolutely no information. The site is hosted
             by a third party. Hosting providers commonly process technical information such as IP address, browser
-            type, and request logs in order to deliver the site. If analytics or advertising are added later, those
-            third-party services may have their own privacy policies and may collect technical information under their
-            own terms. No advertising network is connected in the current cleaner.
+            type, and request logs in order to deliver the site. Google AdSense is loaded from the page head for
+            advertising. Google may set cookies and collect technical or usage information under its own policy at{" "}
+            <a className="text-cyan" href="https://policies.google.com/privacy">
+              policies.google.com/privacy
+            </a>
+            . The cleaner still does not upload pasted text to this site's server.
           </p>
           <h2 className="pt-4 text-xl font-semibold text-fg">Contact</h2>
           <p>
