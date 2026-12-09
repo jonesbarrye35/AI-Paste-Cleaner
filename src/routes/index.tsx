@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ManualAd } from "@/components/ad-placeholder";
+import { AffiliateSection } from "@/components/affiliate-section";
 import { BeforeAfter } from "@/components/before-after";
 import { FaqSection } from "@/components/faq-section";
 import { Features } from "@/components/features";
@@ -36,6 +37,7 @@ function Home() {
       <HowItWorks />
       <Features />
       <BeforeAfter />
+      <AffiliateSection />
       <FaqSection />
     </PageShell>
   );

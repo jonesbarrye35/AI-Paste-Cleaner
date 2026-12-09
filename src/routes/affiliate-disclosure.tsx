@@ -38,21 +38,16 @@ function AffiliateDisclosurePage() {
         <h1 className="text-3xl font-semibold tracking-tight text-balance">Affiliate Disclosure</h1>
         <div className="mt-8 space-y-4 text-base leading-relaxed text-pretty text-muted">
           <p>
-            AI Paste Cleaner is free to use. You do not need Grammarly, ProWritingAid, or any other product to clean
-            text.
+            AI Paste Cleaner is free to use. You do not need Brandify, or any other product, to clean text.
           </p>
           <p>
-            The site may link to writing tools as affiliate recommendations. If you click a link and later make a
-            qualifying purchase, the site owner may earn a commission. That does not change the price you pay at the
-            merchant, and it does not change how the cleaner works.
+            The homepage links to Brandify through an Awin affiliate link. If you follow that link and later make a
+            qualifying purchase or request, the site owner may earn a commission. That does not change the price you
+            pay, and it does not change how the cleaner works.
           </p>
           <p>
-            Approved affiliate URLs have not been added yet, so the homepage does not link to Grammarly,
-            ProWritingAid, or any other merchant. When a real affiliate link is added, it will be labeled as such.
-          </p>
-          <p>
-            Recommendations sit below the tool. They are not inside the editor, and they are not required to copy or
-            download cleaned text.
+            The Brandify link is labeled as an affiliate recommendation. It sits below the tool. It is not inside the
+            editor, and it is not required to copy or download cleaned text.
           </p>
           <p>
             For how pasted text is handled, read the{" "}

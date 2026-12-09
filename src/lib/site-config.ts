@@ -18,18 +18,12 @@ export const siteConfig = {
   adSlot: "5952292410",
   affiliates: [
     {
-      id: "grammarly",
-      name: "Grammarly",
-      description: "Polish your writing, improve clarity, and catch grammar mistakes.",
-      button: "Explore Grammarly",
-      href: "",
-    },
-    {
-      id: "prowritingaid",
-      name: "ProWritingAid",
-      description: "Improve your writing style, readability, and overall content quality.",
-      button: "Explore ProWritingAid",
-      href: "",
+      id: "brandify",
+      name: "Brandify",
+      description:
+        "An optional SEO and AI-visibility service for businesses that want to be found in search and AI answers. The cleaner works without it.",
+      button: "Visit Brandify",
+      href: "https://www.awin1.com/cread.php?awinmid=130919&awinaffid=3168236",
     },
   ],
 } as const;
