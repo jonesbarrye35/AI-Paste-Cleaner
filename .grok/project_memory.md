@@ -1,0 +1,1 @@
+- Ai Paste Cleaner project: web app to clean/humanize AI-pasted text (strip formatting/markdown, remove artifacts, light rewrite). Monetized via Google AdSense + affiliate links. Started with single-file HTML/JS prototype in artifacts/index.html [2026-12-08]

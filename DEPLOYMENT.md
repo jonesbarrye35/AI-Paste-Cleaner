@@ -2,7 +2,7 @@
 
 The cleaner is a static website. Text is processed in the visitor's browser. You do not need an API key, database, or paid plan for the tool to work.
 
-Replace `https://your-domain.example` in these files before you rely on search results:
+The live origin is `https://aipastecleaner.com`. It is set in:
 
 - `src/lib/site-config.ts` (`canonicalOrigin`, and `contactEmail` if you want one)
 - `public/robots.txt`
@@ -54,7 +54,7 @@ Publish again after saving so the live site updates.
 
 Stay on the free host subdomain as long as you want. Later, in Vercel or Netlify, open the project domain settings, add the domain you already own, and follow their DNS instructions at your registrar. Buying a domain is optional and is the only step that usually costs money.
 
-After the domain works, replace `canonicalOrigin` and the sitemap and robots URLs, then publish again.
+After a domain change, update `canonicalOrigin`, `public/sitemap.xml`, and `public/robots.txt`, then publish again.
 
 ## 7. Affiliate links
 
@@ -66,4 +66,4 @@ The cleaner must stay free. Recommendations are optional.
 4. Keep the disclosure text on the home page and the affiliate disclosure page accurate.
 5. Publish again.
 
-The ad box under the recommendations is only a labeled placeholder. Do not paste an ad-network script in until you have chosen a network and updated the privacy policy.
+Google AdSense is already included from the page head for publisher `ca-pub-2824072063531929`. `public/ads.txt` lists that publisher. Do not add a second copy of the AdSense loader. A display unit still needs an ad slot from the AdSense account before an ad can render in the reserved box. Keep the privacy policy accurate if that changes.

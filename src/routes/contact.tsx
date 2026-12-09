@@ -1,18 +1,33 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageShell } from "@/components/page-shell";
-import { canonicalUrl, siteConfig } from "@/lib/site-config";
+import { canonicalUrl, shareMeta, siteConfig } from "@/lib/site-config";
+import { breadcrumbJsonLd } from "@/lib/structured-data";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact – AI Paste Cleaner" },
-      {
-        name: "description",
-        content: "Contact the owner of AI Paste Cleaner. No account is required to use the free text cleaner.",
-      },
-    ],
-    links: [{ rel: "canonical", href: canonicalUrl("/contact") }],
-  }),
+  head: () => {
+    const title = "Contact – AI Paste Cleaner";
+    const description =
+      "Contact the owner of AI Paste Cleaner. No account is required to use the free text cleaner.";
+    return {
+      meta: [
+        { title },
+        { name: "description", content: description },
+        ...shareMeta("/contact", title, description),
+      ],
+      links: [{ rel: "canonical", href: canonicalUrl("/contact") }],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify(
+            breadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Contact", path: "/contact" },
+            ]),
+          ),
+        },
+      ],
+    };
+  },
   component: ContactPage,
 });
 
@@ -31,10 +46,7 @@ function ContactPage() {
               about the site, partnerships, or privacy questions.
             </p>
           ) : (
-            <p>
-              Contact details have not been added yet. The site owner can set a public email address in the site
-              configuration. Until then, this page stays empty on purpose rather than showing a fake address.
-            </p>
+            <p>A public email address has not been published yet. This page does not show a placeholder address.</p>
           )}
           <p>The cleaner does not send your pasted text anywhere, and this page does not include a message form.</p>
         </div>

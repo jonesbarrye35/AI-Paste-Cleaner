@@ -1,13 +1,33 @@
-export function AdPlaceholder() {
+import { useEffect } from "react";
+import { siteConfig } from "@/lib/site-config";
+
+declare global {
+  interface Window {
+    adsbygoogle?: unknown[];
+  }
+}
+
+export function ManualAd() {
+  const slot = siteConfig.adSlot;
+
+  useEffect(() => {
+    if (!slot) return;
+    const ads = (window.adsbygoogle = window.adsbygoogle || []);
+    ads.push({});
+  }, [slot]);
+
+  if (!slot) return null;
+
   return (
-    <aside aria-label="Advertisement placeholder" className="mx-auto w-full max-w-6xl px-4 pb-16">
-      <div className="rounded-card border border-dashed border-border bg-bg-elev px-4 py-8 text-center">
-        <p className="text-xs font-medium tracking-wide text-muted uppercase">Advertisement</p>
-        <p className="mx-auto mt-2 max-w-lg text-sm text-pretty text-muted">
-          Reserved for a future ad placement. No advertising network is connected, and nothing here interrupts the
-          cleaner.
-        </p>
-      </div>
+    <aside aria-label="Advertisement" className="mx-auto w-full max-w-3xl px-4 py-6">
+      <ins
+        className="adsbygoogle"
+        style={{ display: "block" }}
+        data-ad-client={siteConfig.adClient}
+        data-ad-slot={slot}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      />
     </aside>
   );
 }

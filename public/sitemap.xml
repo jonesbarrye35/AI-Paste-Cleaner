@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-domain.example/</loc>
+    <loc>https://aipastecleaner.com/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://your-domain.example/privacy</loc>
+    <loc>https://aipastecleaner.com/privacy</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://your-domain.example/affiliate-disclosure</loc>
+    <loc>https://aipastecleaner.com/affiliate-disclosure</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://your-domain.example/contact</loc>
+    <loc>https://aipastecleaner.com/contact</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>

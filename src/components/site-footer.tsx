@@ -16,7 +16,7 @@ export function SiteFooter() {
         <div>
           <p className="text-sm font-semibold">{siteConfig.name}</p>
           <p className="mt-2 max-w-md text-sm text-pretty text-muted">
-            Less formatting frustration. More time getting things done.
+            A free browser tool for text copied out of AI chats. Operated by Cajunsity Graphics.
           </p>
         </div>
         <nav aria-label="Footer">

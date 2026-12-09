@@ -4,7 +4,7 @@ import { faqs } from "@/lib/faq";
 export function FaqSection() {
   return (
     <section id="faq" className="mx-auto w-full max-w-3xl px-4 py-16">
-      <h2 className="text-3xl font-semibold tracking-tight text-balance">Questions</h2>
+      <h2 className="text-3xl font-semibold tracking-tight text-balance">Frequently asked questions</h2>
       <div className="mt-8 divide-y divide-border border-y border-border">
         {faqs.map((item) => (
           <details key={item.question} className="group">

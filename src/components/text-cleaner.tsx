@@ -18,22 +18,22 @@ const modes: { id: OutputMode; label: string; description: string }[] = [
   {
     id: "plain",
     label: "Plain Text",
-    description: "Remove Markdown and styling while keeping readable paragraphs and lists.",
+    description: "Takes off Markdown and leaves readable paragraphs and lists.",
   },
   {
     id: "email",
     label: "Email Ready",
-    description: "Use clean paragraph spacing, readable headings, and simple email lists.",
+    description: "Shorter paragraphs and simple lists for a message.",
   },
   {
     id: "social",
     label: "Social Media Caption",
-    description: "Keep emojis, hashtags, and intentional line breaks for a caption.",
+    description: "Keeps emojis, hashtags, and the line breaks you meant to keep.",
   },
   {
     id: "document",
     label: "Document Ready",
-    description: "Keep headings, paragraphs, and lists without raw Markdown syntax.",
+    description: "Headings, paragraphs, and lists without the raw Markdown marks.",
   },
 ];
 
@@ -203,7 +203,7 @@ export function TextCleaner() {
           <div className="grid min-w-0 gap-4 lg:grid-cols-2">
             <div className="flex min-w-0 flex-col gap-3">
               <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
-                <h2 className="text-lg font-semibold">Paste Your Messy Text</h2>
+                <h2 className="text-lg font-semibold">Paste your text</h2>
                 <CountLine text={input} />
               </div>
               <label htmlFor="messy-text" className="sr-only">
@@ -241,7 +241,7 @@ export function TextCleaner() {
 
             <div className="flex min-w-0 flex-col gap-3">
               <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
-                <h2 className="text-lg font-semibold">Your Clean Text</h2>
+                <h2 className="text-lg font-semibold">Cleaned text</h2>
                 <CountLine text={output} />
               </div>
               <label htmlFor="clean-text" className="sr-only">

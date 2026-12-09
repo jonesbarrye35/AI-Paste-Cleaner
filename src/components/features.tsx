@@ -2,33 +2,33 @@ import { Hash, Mail, Minus, RemoveFormatting, ShieldCheck, Space } from "lucide-
 
 const features = [
   {
-    title: "Markdown Removal",
-    body: "Remove unwanted asterisks, heading markers, and formatting symbols.",
+    title: "Markdown",
+    body: "Asterisks, heading marks, and code fences come off. Links and sentences stay.",
     icon: RemoveFormatting,
   },
   {
-    title: "Smart Dash Cleanup",
-    body: "Replace unnecessary long dashes without damaging legitimate punctuation.",
+    title: "Long dashes",
+    body: "Turn an AI-style dash into a comma, a period, a hyphen, or a space. Word hyphens can stay.",
     icon: Minus,
   },
   {
-    title: "Spacing Correction",
-    body: "Fix excessive spaces, blank lines, and strange formatting.",
+    title: "Spacing",
+    body: "Extra spaces and stacks of blank lines come back to normal paragraphs.",
     icon: Space,
   },
   {
-    title: "Email-Ready Text",
-    body: "Prepare clean content for professional communication.",
+    title: "Email",
+    body: "Shorter paragraphs and simple lists, ready to paste into a message.",
     icon: Mail,
   },
   {
-    title: "Social Media Ready",
-    body: "Make captions easier to read and publish.",
+    title: "Captions",
+    body: "Line breaks, emojis, and real hashtags stay. Heading marks do not.",
     icon: Hash,
   },
   {
-    title: "Privacy First",
-    body: "Process text directly in your browser without uploading content.",
+    title: "On your device",
+    body: "Cleaning runs in this browser. Closing the page clears the draft.",
     icon: ShieldCheck,
   },
 ];
@@ -37,9 +37,9 @@ export function Features() {
   return (
     <section id="features" className="bg-bg-elev">
       <div className="mx-auto w-full max-w-6xl px-4 py-16">
-        <h2 className="text-3xl font-semibold tracking-tight text-balance">Cleanup that stays out of the way</h2>
+        <h2 className="text-3xl font-semibold tracking-tight text-balance">What gets cleaned</h2>
         <p className="mt-3 max-w-2xl text-pretty text-muted">
-          Remove Markdown from text, tidy AI-style dashes, and fix spacing. Nothing here rewrites your message.
+          The message stays. These are the leftovers the cleaner is built to handle.
         </p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((feature) => (

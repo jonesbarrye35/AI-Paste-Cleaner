@@ -2,18 +2,18 @@ import { ClipboardPaste, Copy, Sparkles } from "lucide-react";
 
 const steps = [
   {
-    title: "Paste Your Text",
-    body: "Copy content from ChatGPT, Claude, Gemini, or wherever you write.",
+    title: "Paste the draft",
+    body: "From ChatGPT, Claude, Gemini, or any place the asterisks and heading marks came along.",
     icon: ClipboardPaste,
   },
   {
-    title: "Clean Your Text",
-    body: "Choose your preferred format and let AI Paste Cleaner remove unwanted formatting.",
+    title: "Choose a format",
+    body: "Plain text, an email, a social caption, or a document. The words stay the same.",
     icon: Sparkles,
   },
   {
-    title: "Copy and Use",
-    body: "Copy your clean text and paste it into your email, social media post, document, or anywhere else.",
+    title: "Copy or download",
+    body: "Put the result in a message, a post, a doc, or a plain .txt file.",
     icon: Copy,
   },
 ];
@@ -21,9 +21,7 @@ const steps = [
 export function HowItWorks() {
   return (
     <section id="how-it-works" className="mx-auto w-full max-w-6xl px-4 py-16">
-      <h2 className="max-w-2xl text-3xl font-semibold tracking-tight text-balance">
-        Three Steps. No More Formatting Headaches.
-      </h2>
+      <h2 className="max-w-2xl text-3xl font-semibold tracking-tight text-balance">Paste it. Clean it. Use it.</h2>
       <ol className="mt-8 grid gap-4 md:grid-cols-3">
         {steps.map((step, index) => (
           <li key={step.title} className="rounded-card border border-border bg-card p-4">

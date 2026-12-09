@@ -1,4 +1,5 @@
 {
   "title": "AI Paste Cleaner",
+  "description": "Paste ChatGPT, Claude, or Gemini text and copy it back clean. Removes Markdown, extra spaces, and long dashes in your browser.",
   "card": "custom"
 }

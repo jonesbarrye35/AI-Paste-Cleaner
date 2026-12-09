@@ -1,19 +1,33 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell } from "@/components/page-shell";
-import { canonicalUrl, siteConfig } from "@/lib/site-config";
+import { canonicalUrl, shareMeta } from "@/lib/site-config";
+import { breadcrumbJsonLd } from "@/lib/structured-data";
 
 export const Route = createFileRoute("/affiliate-disclosure")({
-  head: () => ({
-    meta: [
-      { title: "Affiliate Disclosure – AI Paste Cleaner" },
-      {
-        name: "description",
-        content:
-          "AI Paste Cleaner may use affiliate links. The text cleaner stays free and does not require any recommended product.",
-      },
-    ],
-    links: [{ rel: "canonical", href: canonicalUrl("/affiliate-disclosure") }],
-  }),
+  head: () => {
+    const title = "Affiliate Disclosure – AI Paste Cleaner";
+    const description =
+      "AI Paste Cleaner may use affiliate links. The text cleaner stays free and does not require any recommended product.";
+    return {
+      meta: [
+        { title },
+        { name: "description", content: description },
+        ...shareMeta("/affiliate-disclosure", title, description),
+      ],
+      links: [{ rel: "canonical", href: canonicalUrl("/affiliate-disclosure") }],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify(
+            breadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Affiliate Disclosure", path: "/affiliate-disclosure" },
+            ]),
+          ),
+        },
+      ],
+    };
+  },
   component: AffiliateDisclosurePage,
 });
 
@@ -33,18 +47,9 @@ function AffiliateDisclosurePage() {
             merchant, and it does not change how the cleaner works.
           </p>
           <p>
-            The current recommendation links are placeholders, not live affiliate offers. Replace them in{" "}
-            <span className="text-fg">src/lib/site-config.ts</span> when you have approved affiliate URLs. Until then,
-            they point at example.com and should not be treated as partner destinations.
+            Approved affiliate URLs have not been added yet, so the homepage does not link to Grammarly,
+            ProWritingAid, or any other merchant. When a real affiliate link is added, it will be labeled as such.
           </p>
-          <h2 className="pt-4 text-xl font-semibold text-fg">Current placeholders</h2>
-          <ul className="list-disc space-y-2 pl-5">
-            {siteConfig.affiliates.map((item) => (
-              <li key={item.id} className="break-all">
-                {item.name}: {item.href}
-              </li>
-            ))}
-          </ul>
           <p>
             Recommendations sit below the tool. They are not inside the editor, and they are not required to copy or
             download cleaned text.
